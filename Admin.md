@@ -1,6 +1,8 @@
 # admin
 The admin endpoint currently does not react to any requests and has no functions associated with it.
 
+***
+
 ## admin/nodes/
 
 The admin/nodes/ endpoint currently responds to GET requests.
@@ -38,3 +40,5 @@ Example Response:
     }
 }
 ```
+
+***
